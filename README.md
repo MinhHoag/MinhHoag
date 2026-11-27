@@ -1,12 +1,142 @@
-- 👋 Hi, I’m @MinhHoag
-- 👀 I’m interested in reading comics, listening to musics and playing video games
-- 🌱 I’m currently learning Computer Engineer in KU
-- 💞️ I’m looking to collaborate on ...\
-- 📫 How to reach me facebook.com/dhhminh on facebook, dhhminh@gmail.com on email
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I used to got electrical shock from a fan when I was 10
+<h2 align="center">Minh Dang</h2>
 
-<!---
-MinhHoag/MinhHoag is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  Computer Engineering senior at the University of Kansas, graduating May 2027.<br>
+  FPGA design, embedded firmware, and frontend and desktop apps.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/minhhoag1806"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/MinhHoag"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+## Tech I Work With
+
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![VHDL](https://img.shields.io/badge/-VHDL-4B5563?style=flat-square)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Hardware and embedded:** FPGA (Nexys A7), Arduino, ESP32-S3, UART, soldering, circuit prototyping, PCB layout.<br>
+**Engineering tools:** MATLAB, PSpice, Autodesk EAGLE, Webots.
+
+## Featured Project
+
+### [EasyClipboard](https://github.com/MinhHoag/EasyClipboard)
+
+<a href="https://github.com/MinhHoag/EasyClipboard"><img src="assets/easyclipboard.png" alt="EasyClipboard week calendar with copied text and photos" width="100%"></a>
+
+Copy on an iPhone, paste on a Windows PC, and back again. [Download](https://github.com/MinhHoag/EasyClipboard/releases/latest)
+
+<details>
+<summary>Details</summary>
+<br>
+
+Runs over Tailscale, so it works on any Wi-Fi or cellular without a cloud service. Keeps an encrypted history with a calendar, pairs with one QR scan, and updates itself from GitHub Releases.
+
+**Stack:** C#, .NET WinForms, iOS Shortcuts, Tailscale
+
+</details>
+
+## Software
+
+### [CustomFolder](https://github.com/MinhHoag/CustomFolder)
+
+<a href="https://github.com/MinhHoag/CustomFolder"><img src="assets/customfolder.png" alt="CustomFolder settings in Playnite" width="100%"></a>
+
+Playnite extension that makes a folder for each game.
+
+<details>
+<summary>Details</summary>
+<br>
+
+Open source. Creates per-game folders from presets, with custom base folders, path checks for safer file operations, and support for portable Playnite. Versioned releases, listed in the Playnite add-on database.
+
+**Stack:** C#, Playnite SDK
+
+</details>
+
+### [Your GPA Must Be Desperate](https://github.com/MinhHoag/desperate-gpa)
+
+<a href="https://minhhoag.github.io/desperate-gpa/"><img src="assets/desperate-gpa.png" alt="Your GPA Must Be Desperate gameplay" width="100%"></a>
+
+A study game made from your own notes. [Live site](https://minhhoag.github.io/desperate-gpa/)
+
+<details>
+<summary>Details</summary>
+<br>
+
+Upload your notes, an AI agent builds the deck, and you answer in waves with combos, shields and a boss round.
+
+**Stack:** JavaScript
+
+</details>
+
+### [TodoProj](https://github.com/MinhHoag/TodoProj)
+
+<a href="https://todoproj-40e90.web.app"><img src="assets/todoproj.png" alt="TodoProj task list" width="100%"></a>
+
+To-do web app with sign-in. [Live site](https://todoproj-40e90.web.app)
+
+<details>
+<summary>Details</summary>
+<br>
+
+Sign-in and a guest mode, a task list, completed tasks and a table view. Deployed on Firebase Hosting, with preview builds for pull requests.
+
+**Stack:** Angular, TypeScript, SCSS, Firebase
+
+</details>
+
+## Hardware and Embedded
+
+- **FPGA Combination Lock**: four-digit lock on a Nexys A7, written in VHDL.
+- **Automatic Braking System**: Arduino car that brakes using a LiDAR sensor, in C/C++.
+- **MAP** *(in progress)*: pocket voice assistant on an ESP32-S3.
+
+## Events and Hackathons
+
+### [Lumi](https://github.com/ChinhQuy29/techstars)
+
+<a href="https://github.com/ChinhQuy29/techstars"><img src="assets/lumi.png" alt="Lumi home screen with the robot character" width="100%"></a>
+
+Learning companion where kids teach math to a character. Built with a team at Techstars.
+
+<details>
+<summary>Details</summary>
+<br>
+
+Kids correct the character's deliberate mistakes and explain their reasoning. I built the phone joystick controls, Town navigation and the worksheet practice flow, kept the tutor's hints on the selected problem, and applied playtest feedback.
+
+**Stack:** React, TypeScript, Python, FastAPI
+
+</details>
+
+### [The Moss Veil](https://devpost.com/software/the-moss-veil)
+
+<a href="https://devpost.com/software/the-moss-veil"><img src="assets/the-moss-veil.png" alt="The Moss Veil gameplay with the player and a red forest boss" width="100%"></a>
+
+2D platformer, Best Beginner Project at HackKU 2024.
+
+<details>
+<summary>Details</summary>
+<br>
+
+Built in a weekend. I led the team, learned Unity during the event, and worked on gameplay, animation mapping and level design.
+
+**Stack:** Unity, C# · [Assets](https://github.com/MinhHoag/Assets)
+
+</details>
+
+## Experience
+
+- **VNG Corporation, Frontend Software Intern** · `Jun 2025 – Aug 2025`
+- **University of Kansas, Undergraduate TA, Physics I** · `Spring 2026`
