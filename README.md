@@ -32,7 +32,7 @@
 
 ### [EasyClipboard](https://github.com/MinhHoag/EasyClipboard)
 
-<a href="https://github.com/MinhHoag/EasyClipboard"><img src="assets/easyclipboard.png" alt="EasyClipboard week calendar with copied text and photos" width="100%"></a>
+<a href="https://github.com/MinhHoag/EasyClipboard"><img src="assets/easyclipboard.png" alt="EasyClipboard receiving, with clipboard history" width="100%"></a>
 
 Copy on an iPhone, paste on a Windows PC, and back again. [Download](https://github.com/MinhHoag/EasyClipboard/releases/latest)
 
