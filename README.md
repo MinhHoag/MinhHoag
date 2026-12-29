@@ -2,12 +2,38 @@
 
 <p align="center">
   Computer Engineering senior at the University of Kansas, graduating May 2027.<br>
+  Former Frontend Software Intern at VNG Corporation.<br>
   I build embedded devices and Windows apps, from offline speech recognition on an ESP32-S3 to a shared clipboard for iPhone and PC.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/minhhoag1806"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
+
+## Tools and technologies
+
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-24292F?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![VHDL](https://img.shields.io/badge/-VHDL-4B5563?style=flat-square)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<details>
+<summary>More tools and skills</summary>
+
+**Windows development** · .NET, WinForms, Win32, Direct2D, DirectComposition.<br>
+**Hardware and embedded** · TinyML, BLE, FPGA (Nexys A7), Arduino, ESP32-S3, UART, soldering, circuit prototyping, PCB layout.<br>
+**Engineering tools** · MATLAB, PSpice, Autodesk EAGLE, Webots.
+
+</details>
 
 ## Main projects
 
@@ -45,16 +71,6 @@ What started as a small lyrics overlay for Windows has grown into a native music
 The mini player, settings and full-screen view each run in a separate process that exits when you close it.
 
 **Stack** · Rust, Win32, Direct2D, DirectComposition
-
-## Experience
-
-- **VNG Corporation, Frontend Software Intern** · `Jun 2025 – Aug 2025`
-- **University of Kansas, Undergraduate TA, Physics I** · `Spring 2026`
-
-## Hardware and Embedded
-
-- **FPGA Combination Lock**: four-digit lock on a Nexys A7, written in VHDL.
-- **Automatic Braking System**: Arduino car that brakes using a LiDAR sensor, in C/C++.
 
 ## Events and Hackathons
 
@@ -131,23 +147,3 @@ Open source. Creates per-game folders from presets, with custom base folders, pa
 **Stack** · C#, Playnite SDK
 
 </details>
-
-## Tools and technologies
-
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-24292F?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![VHDL](https://img.shields.io/badge/-VHDL-4B5563?style=flat-square)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Windows development** · .NET, WinForms, Win32, Direct2D, DirectComposition.<br>
-**Hardware and embedded** · TinyML, BLE, FPGA (Nexys A7), Arduino, ESP32-S3, UART, soldering, circuit prototyping, PCB layout.<br>
-**Engineering tools** · MATLAB, PSpice, Autodesk EAGLE, Webots.
