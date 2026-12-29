@@ -14,6 +14,7 @@
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-24292F?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![VHDL](https://img.shields.io/badge/-VHDL-4B5563?style=flat-square)
@@ -23,12 +24,14 @@
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/-PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <details>
 <summary>More tools and skills</summary>
 
 **Windows development** · .NET, WinForms, Win32, Direct2D, DirectComposition.<br>
+**Automation and networking** · iOS Shortcuts, Tailscale.<br>
 **Hardware and embedded** · TinyML, BLE, FPGA (Nexys A7), Arduino, ESP32-S3, UART, soldering, circuit prototyping, PCB layout.<br>
 **Engineering tools** · MATLAB, PSpice, Autodesk EAGLE, Webots.
 
