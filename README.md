@@ -15,9 +15,10 @@
 
 A pocket voice companion with an e-paper display. It recognizes spoken task commands on the ESP32-S3 and saves edits offline, then syncs over Wi-Fi.
 
-| Enclosure render | Breadboard prototype |
-| :---: | :---: |
-| [![MAP enclosure design with an e-paper screen and three buttons](assets/map-render.png)](https://github.com/MinhHoag/map-device) | [![ESP32-S3 breadboard prototype with buttons and buzzer](assets/map-prototype.jpg)](https://github.com/MinhHoag/map-device) |
+<p align="center">
+  <a href="https://github.com/MinhHoag/map-device"><img src="assets/map-showcase.gif" width="69%" alt="Animated showcase of the MAP enclosure design"></a>
+  <a href="https://github.com/MinhHoag/map-device/blob/main/assets/prototype-awake.jpg"><img src="assets/map-prototype.jpg" width="29%" alt="MAP prototype with the e-paper home screen and three buttons"></a>
+</p>
 
 To fit the speech model in flash, I used 4-bit quantization to shrink it from **39 MB to 5.99 MB**. On 12 held-out voice commands recorded with the board's microphone, fine-tuning improved recognition from **3 to 9 correct**. [Engineering report](https://github.com/MinhHoag/map-device/blob/HEAD/docs/ENGINEERING_REPORT.md)
 
@@ -55,48 +56,6 @@ The mini player, settings and full-screen view each run in a separate process th
 - **FPGA Combination Lock**: four-digit lock on a Nexys A7, written in VHDL.
 - **Automatic Braking System**: Arduino car that brakes using a LiDAR sensor, in C/C++.
 
-## Just for fun
-
-### [ASCII Aquarium](https://github.com/MinhHoag/ascii-aquarium)
-
-A little Windows aquarium made out of text. Name the fish, drop food at the surface and rearrange the tank.
-
-<a href="https://github.com/MinhHoag/ascii-aquarium"><img src="assets/ascii-aquarium.png" alt="Colorful ASCII fish swimming above a lighthouse, plants and a treasure chest" width="100%"></a>
-
-## Other software
-
-### [CustomFolder](https://github.com/MinhHoag/CustomFolder)
-
-<a href="https://github.com/MinhHoag/CustomFolder"><img src="assets/customfolder.png" alt="CustomFolder settings in Playnite" width="100%"></a>
-
-Playnite extension that makes a folder for each game.
-
-<details>
-<summary>Details</summary>
-<br>
-
-Open source. Creates per-game folders from presets, with custom base folders, path checks for safer file operations, and support for portable Playnite. Versioned releases, listed in the Playnite add-on database.
-
-**Stack** · C#, Playnite SDK
-
-</details>
-
-### [Your GPA Must Be Desperate](https://github.com/MinhHoag/desperate-gpa)
-
-<a href="https://minhhoag.github.io/desperate-gpa/"><img src="assets/desperate-gpa.png" alt="Your GPA Must Be Desperate gameplay" width="100%"></a>
-
-A study game made from your own notes. [Live site](https://minhhoag.github.io/desperate-gpa/)
-
-<details>
-<summary>Details</summary>
-<br>
-
-Build a question deck from your notes locally or with AI, then play through timed waves with combos, shields and a boss round.
-
-**Stack** · JavaScript
-
-</details>
-
 ## Events and Hackathons
 
 ### [Lumi](https://github.com/ChinhQuy29/techstars)
@@ -128,6 +87,48 @@ Kids correct the character's deliberate mistakes and explain their reasoning. I 
 Built in a weekend. I led the team, learned Unity during the event, and worked on gameplay, animation mapping and level design.
 
 **Stack** · Unity, C# · [Assets](https://github.com/MinhHoag/Assets)
+
+</details>
+
+## Just for fun
+
+### [ASCII Aquarium](https://github.com/MinhHoag/ascii-aquarium)
+
+A little Windows aquarium made out of text. Name the fish, drop food at the surface and rearrange the tank.
+
+<a href="https://github.com/MinhHoag/ascii-aquarium"><img src="assets/ascii-aquarium.png" alt="Colorful ASCII fish swimming above a lighthouse, plants and a treasure chest" width="100%"></a>
+
+## Other software
+
+### [Your GPA Must Be Desperate](https://github.com/MinhHoag/desperate-gpa)
+
+<a href="https://minhhoag.github.io/desperate-gpa/"><img src="assets/desperate-gpa.png" alt="Your GPA Must Be Desperate gameplay" width="100%"></a>
+
+A study game made from your own notes. [Live site](https://minhhoag.github.io/desperate-gpa/)
+
+<details>
+<summary>Details</summary>
+<br>
+
+Build a question deck from your notes locally or with AI, then play through timed waves with combos, shields and a boss round.
+
+**Stack** · JavaScript
+
+</details>
+
+### [CustomFolder](https://github.com/MinhHoag/CustomFolder)
+
+<a href="https://github.com/MinhHoag/CustomFolder"><img src="assets/customfolder.png" alt="CustomFolder settings in Playnite" width="100%"></a>
+
+Playnite extension that makes a folder for each game.
+
+<details>
+<summary>Details</summary>
+<br>
+
+Open source. Creates per-game folders from presets, with custom base folders, path checks for safer file operations, and support for portable Playnite. Versioned releases, listed in the Playnite add-on database.
+
+**Stack** · C#, Playnite SDK
 
 </details>
 
