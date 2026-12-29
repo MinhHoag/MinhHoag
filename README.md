@@ -2,8 +2,7 @@
 
 <p align="center">
   Computer Engineering senior at the University of Kansas, graduating May 2027.<br>
-  Former Frontend Software Intern at VNG Corporation.<br>
-  I build embedded devices and Windows apps, from offline speech recognition on an ESP32-S3 to a shared clipboard for iPhone and PC.
+  FPGA design, ESP32-S3 firmware, frontend development, and desktop apps in .NET and Rust.
 </p>
 
 <p align="center">
@@ -114,8 +113,6 @@ A little Windows aquarium made out of text. Name the fish, drop food at the surf
 
 <a href="https://github.com/MinhHoag/ascii-aquarium"><img src="assets/ascii-aquarium.png" alt="Colorful ASCII fish swimming above a lighthouse, plants and a treasure chest" width="100%"></a>
 
-## Other software
-
 ### [Your GPA Must Be Desperate](https://github.com/MinhHoag/desperate-gpa)
 
 <a href="https://minhhoag.github.io/desperate-gpa/"><img src="assets/desperate-gpa.png" alt="Your GPA Must Be Desperate gameplay" width="100%"></a>
@@ -131,6 +128,8 @@ Build a question deck from your notes locally or with AI, then play through time
 **Stack** · JavaScript
 
 </details>
+
+## Other software
 
 ### [CustomFolder](https://github.com/MinhHoag/CustomFolder)
 
