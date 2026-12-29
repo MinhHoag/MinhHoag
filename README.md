@@ -59,7 +59,7 @@ Pair once with a QR code. Transfers work over Wi-Fi or cellular through Tailscal
 
 **Stack** · C#, .NET WinForms, iOS Shortcuts, Tailscale
 
-## Side project in focus
+## Current working on project
 
 ### [Sirenuse](https://github.com/MinhHoag/Sirenuse)
 
